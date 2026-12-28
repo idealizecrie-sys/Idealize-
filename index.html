@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idealize &amp; Crie | Presentes Personalizados em Embu das Artes</title>
+<meta name="description" content="Canecas, camisetas, copos, kits e gravação a laser personalizados em Embu das Artes/SP. Sua ideia, nosso jeito, momentos que marcam. Peça pelo WhatsApp.">
+<style>
+:root{
+  --navy:#14213d; --navy2:#1d2f57; --coral:#ff5a5f; --pink:#e93d82;
+  --amber:#ffb703; --cream:#fff8f0; --paper:#fffdf9; --ink:#1c2434;
+  --muted:#5b6577; --line:#f0e2d4; --green:#22b45e; --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* topo */
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;padding:10px 0}
+.logo{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 10px rgba(20,33,61,.18)}
+.brand{font-weight:900;font-size:1.15rem;color:var(--navy);letter-spacing:-.02em}
+.brand small{display:block;font-weight:600;font-size:.72rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+nav{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:.95rem;color:var(--navy)}
+nav a:hover{color:var(--pink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;font-weight:800;
+  padding:12px 22px;border-radius:999px;box-shadow:0 6px 18px rgba(34,180,94,.35);transition:.15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn.top{padding:9px 18px;font-size:.92rem}
+@media(max-width:760px){nav{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,#ffd9a0 0,transparent 60%),
+  radial-gradient(700px 420px at -10% 110%,#ffc2d4 0,transparent 55%),var(--cream);
+  padding:56px 0 64px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--pink);
+  font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:6px 14px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(2.3rem,5.4vw,3.7rem);line-height:1.05;letter-spacing:-.03em;color:var(--navy);font-weight:900}
+h1 .hl{background:linear-gradient(90deg,var(--coral),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:18px 0 26px;font-size:1.12rem;color:var(--muted);max-width:34rem}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.price-badge{background:var(--navy);color:#fff;border-radius:16px;padding:10px 18px;line-height:1.25}
+.price-badge b{font-size:1.35rem;color:var(--amber)}
+.price-badge span{display:block;font-size:.78rem;opacity:.85}
+.hero-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hero-photos img{border-radius:var(--radius);aspect-ratio:1/1;object-fit:cover;width:100%;
+  box-shadow:0 16px 36px rgba(20,33,61,.22)}
+.hero-photos img:nth-child(1){transform:rotate(-3deg)}
+.hero-photos img:nth-child(2){transform:rotate(2.5deg) translateY(18px)}
+.hero-photos img:nth-child(3){transform:rotate(2deg)}
+.hero-photos img:nth-child(4){transform:rotate(-2.5deg) translateY(18px)}
+
+/* faixas */
+section{padding:64px 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.02em;color:var(--navy);font-weight:900}
+.sub{color:var(--muted);margin:8px 0 30px;max-width:40rem}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.chip{border:2px solid var(--line);background:#fff;color:var(--navy);font-weight:700;
+  padding:8px 18px;border-radius:999px;cursor:pointer;font-size:.95rem;transition:.15s}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 16px rgba(20,33,61,.06);transition:.18s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,33,61,.14)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.05rem;color:var(--navy)}
+.card p{color:var(--muted);font-size:.92rem;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.price{font-weight:900;font-size:1.15rem;color:var(--pink)}
+.price.consulta{font-size:.9rem;color:var(--muted);font-weight:700}
+.mini{background:var(--green);color:#fff;font-weight:800;font-size:.88rem;padding:9px 16px;border-radius:999px}
+
+/* exclusivos */
+.dark{background:var(--navy);color:#fff}
+.dark h2{color:#fff}.dark .sub{color:#c3cbdf}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.ex-grid figure{border-radius:var(--radius);overflow:hidden;background:var(--navy2)}
+.ex-grid img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.ex-grid figcaption{padding:12px 16px;font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ex-grid figcaption a{color:var(--amber);font-size:.85rem;white-space:nowrap}
+
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+.step .n{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:1.2rem;color:#fff;
+  background:linear-gradient(135deg,var(--coral),var(--pink));margin-bottom:14px}
+.step h3{color:var(--navy);margin-bottom:6px}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* empresas + pix */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:820px){.duo{grid-template-columns:1fr}}
+.panel{border-radius:26px;padding:36px 32px}
+.panel.emp{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
+.panel.emp h2{color:#fff}.panel.emp p{color:#c3cbdf;margin:10px 0 22px}
+.panel.pix{background:#fff;border:2px dashed #ffd9a0}
+.panel.pix p{color:var(--muted);margin:10px 0 22px}
+
+footer{background:var(--navy);color:#c3cbdf;padding:44px 0 90px;font-size:.95rem}
+footer .brand{color:#fff}
+footer a{color:#fff;font-weight:700}
+.foot{display:flex;gap:36px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--green);color:#fff;font-weight:900;
+  padding:15px 24px;border-radius:999px;box-shadow:0 12px 30px rgba(34,180,94,.45)}
+
+.nota{font-size:.82rem;color:var(--muted);margin-top:18px}
+.card img.gif{aspect-ratio:1/1;background:var(--cream)}
+.badge-laser{display:inline-block;background:linear-gradient(90deg,var(--coral),var(--pink));color:#fff;
+  font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <img class="logo" src="img/logo.jpg" alt="Idealize &amp; Crie">
+    <div class="brand">Idealize &amp; Crie<small>Presentes personalizados</small></div>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#modelos">Modelos</a>
+      <a href="#laser">Laser</a>
+      <a href="#canecas">Canecas</a>
+      <a href="#como">Como funciona</a>
+      <a href="#empresas">Empresas</a>
+    </nav>
+    <a class="btn top" id="wa-top" href="#" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Embu das Artes/SP · feito sob encomenda</span>
+      <h1>Tudo o que você imagina, <span class="hl">nós personalizamos!</span></h1>
+      <p class="lead">Canecas, camisetas, copos, kits e <b>gravação a laser</b> com a sua foto, sua arte ou sua marca.
+      Você aprova o layout antes de produzir — sua ideia, nosso jeito, momentos que marcam.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#catalogo">Ver catálogo</a>
+        <div class="price-badge"><span>Caneca personalizada</span><b>R$ 39,90</b></div>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <img src="img/x5.jpg" alt="Caneca personalizada com foto">
+      <img src="img/m62.jpg" alt="Caneca 3D Pikachu">
+      <img src="img/x0.jpg" alt="Caneca de aniversário de casamento">
+      <img src="img/m07.jpg" alt="Caneca 3D Sereia">
+    </div>
+  </div>
+</div>
+
+<section id="catalogo">
+  <div class="wrap">
+    <h2>Catálogo</h2>
+    <p class="sub">Escolha o modelo e peça direto pelo WhatsApp. A arte é feita com a sua foto,
+    nome ou tema — e você aprova antes de produzir.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+
+<section id="modelos" style="padding-top:0">
+  <div class="wrap">
+    <h2>Modelos personalizados</h2>
+    <p class="sub">Trabalhos reais saindo da nossa produção. Gostou de um modelo?
+    Fazemos igualzinho com a sua foto, seu nome e sua frase.</p>
+    <div class="grid" id="grid-modelos"></div>
+  </div>
+</section>
+
+<section id="laser" class="dark">
+  <div class="wrap">
+    <span class="badge-laser">Novidade</span>
+    <h2>Gravação a laser</h2>
+    <p class="sub">Agora a Idealize também grava a laser: nome, logo, foto e desenho em
+    copo térmico, madeira, couro e muito mais. Peça o orçamento pelo WhatsApp.</p>
+    <div class="grid" id="grid-laser"></div>
+    <p class="nota">Imagens ilustrativas dos produtos que gravamos.</p>
+  </div>
+</section>
+
+<section id="canecas">
+  <div class="wrap">
+    <h2>Novos modelos de caneca</h2>
+    <p class="sub">Além da caneca branca clássica de R$ 39,90, agora temos estes modelos
+    para a sua arte. Consulte o preço de cada um pelo WhatsApp.</p>
+    <div class="grid" id="grid-canecas"></div>
+    <p class="nota">Imagens ilustrativas dos modelos disponíveis.</p>
+  </div>
+</section>
+
+<section id="exclusivos" style="padding-top:0">
+  <div class="wrap">
+    <h2>Modelos exclusivos, feitos sob encomenda</h2>
+    <p class="sub">Cada arte abaixo nasceu da foto e da ideia de um cliente. Do mesmo jeito,
+    criamos a sua — para caneca, camiseta, azulejo e muito mais.</p>
+    <div class="ex-grid" id="ex"></div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="sub">Simples, e com a sua aprovação antes de produzir.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Escolha</h3><p>Selecione o modelo no catálogo ou conte a sua ideia.</p></div>
+      <div class="step"><div class="n">2</div><h3>WhatsApp</h3><p>Seu pedido chega pronto, com o modelo escolhido. Envie foto, nome ou tema.</p></div>
+      <div class="step"><div class="n">3</div><h3>Aprove a arte</h3><p>Montamos o layout e você aprova. Só produzimos depois do seu ok.</p></div>
+      <div class="step"><div class="n">4</div><h3>Receba</h3><p>Retire em Embu das Artes ou receba bem embalado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="empresas" style="padding-top:0">
+  <div class="wrap duo">
+    <div class="panel emp">
+      <h2>Empresas, igrejas e escolas</h2>
+      <p>Kits de boas-vindas, polos, camisetas, bonés, squeezes e crachás com a sua marca,
+      em quantidade e com preço de atacado.</p>
+      <a class="btn" id="wa-emp" href="#" target="_blank" rel="noopener">Pedir orçamento em quantidade</a>
+    </div>
+    <div class="panel pix">
+      <h2>Pagamento por Pix</h2>
+      <p>Depois que você aprova a arte, enviamos a chave Pix no WhatsApp e a produção começa.
+      Sem pagar nada antes de ver como vai ficar.</p>
+      <a class="btn ghost" id="wa-pix" href="#" target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <div class="brand">Idealize &amp; Crie</div>
+      <p>Tudo o que você imagina, nós personalizamos!</p>
+    </div>
+    <div>
+      <p>Rua Guaiana, 287 — Embu das Artes/SP</p>
+      <p>WhatsApp <a id="wa-foot" href="#" target="_blank" rel="noopener">(11) 95950-5175</a></p>
+      <p><a href="mailto:idealize.crie@gmail.com">idealize.crie@gmail.com</a> ·
+         <a href="https://www.instagram.com/idealize_crie/" target="_blank" rel="noopener">@idealize_crie</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" id="wa-float" href="#" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+
+<script src="produtos.js"></script>
+<script src="assets-img.js"></script>
+<script>
+const wa = msg => "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(msg);
+document.getElementById("wa-top").href   = wa("Olá, Idealize & Crie! Vim pelo site e quero fazer um pedido.");
+document.getElementById("wa-float").href = wa("Olá, Idealize & Crie! Vim pelo site e quero fazer um pedido.");
+document.getElementById("wa-foot").href  = wa("Olá, Idealize & Crie! Vim pelo site.");
+document.getElementById("wa-emp").href   = wa("Olá! Quero um orçamento em quantidade (empresa, igreja ou escola).");
+document.getElementById("wa-pix").href   = wa("Olá! Quero saber como funciona o pagamento por Pix.");
+
+let filtro = "all";
+function desenhaChips(){
+  const cats = [["all","Todos"], ...Object.entries(CATEGORIAS)];
+  document.getElementById("chips").innerHTML = cats.map(([k,v]) =>
+    `<button class="chip ${k===filtro?"on":""}" onclick="filtra('${k}')">${v}</button>`).join("");
+}
+function filtra(k){ filtro = k; desenhaChips(); desenhaGrid();
+
+// imagens embutidas: troca o caminho pelo data URI quando disponivel
+const SRC = p => (window.ASSETS && window.ASSETS[p]) || p;
+document.querySelectorAll("img[src]").forEach(im => {
+  const r = SRC(im.getAttribute("src"));
+  if (r !== im.getAttribute("src")) im.src = r;
+});
+function cardHTML(p, msg, cls){
+  return `<article class="card">
+    <img loading="lazy" class="${cls||""}" data-path="${p.foto}" alt="${p.nome}">
+    <div class="in"><h3>${p.nome}</h3><p>${p.desc}</p>
+      <div class="row"><span class="price consulta">Sob orçamento</span>
+      <a class="mini" target="_blank" rel="noopener" href="${wa(msg)}">Pedir</a></div>
+    </div></article>`;
+}
+document.getElementById("grid-modelos").innerHTML = MODELOS.map(p =>
+  cardHTML(p, `Olá, Idealize & Crie! Vi o modelo "${p.nome}" no site e quero um personalizado.`, "gif")).join("");
+document.getElementById("grid-laser").innerHTML = LASER.map(p =>
+  cardHTML(p, `Olá, Idealize & Crie! Quero orçamento de gravação a laser: ${p.nome}.`)).join("");
+document.getElementById("grid-canecas").innerHTML = CANECAS_NOVAS.map(p =>
+  cardHTML(p, `Olá, Idealize & Crie! Quero saber o preço da ${p.nome} personalizada.`)).join("");
+
+// carrega os pacotes de imagem so quando a secao se aproxima da tela
+function carregaAssets(arquivos, secaoId){
+  const sec = document.getElementById(secaoId);
+  const aplica = () => sec.querySelectorAll("img[data-path]").forEach(im => { im.src = SRC(im.dataset.path); });
+  new IntersectionObserver((es, ob) => {
+    if (!es[0].isIntersecting) return;
+    ob.disconnect();
+    (Array.isArray(arquivos) ? arquivos : [arquivos]).forEach(a => {
+      const sc = document.createElement("script");
+      sc.src = a; sc.onload = aplica; document.body.appendChild(sc);
+    });
+  }, {rootMargin: "600px"}).observe(sec);
+}
+carregaAssets(["assets-gifs-1.js","assets-gifs-2.js","assets-gifs-3.js"], "modelos");
+carregaAssets("assets-laser.js", "laser");
+carregaAssets("assets-laser.js", "canecas"); }
+function desenhaGrid(){
+  document.getElementById("grid").innerHTML = PRODUTOS
+    .filter(p => filtro === "all" || p.cat === filtro)
+    .map(p => `
+      <article class="card">
+        <img loading="lazy" src="${(window.ASSETS&&window.ASSETS[p.foto])||p.foto}" alt="${p.nome}">
+        <div class="in">
+          <h3>${p.nome}</h3><p>${p.desc}</p>
+          <div class="row">
+            ${p.preco ? `<span class="price">${p.preco}</span>` : `<span class="price consulta">Sob orçamento</span>`}
+            <a class="mini" target="_blank" rel="noopener"
+               href="${wa(`Olá, Idealize & Crie! Quero pedir: ${p.nome}${p.preco ? " ("+p.preco+")" : ""}.`)}">Pedir</a>
+          </div>
+        </div>
+      </article>`).join("");
+}
+document.getElementById("ex").innerHTML = EXCLUSIVOS.map(e => `
+  <figure>
+    <img loading="lazy" src="${(window.ASSETS&&window.ASSETS[e.foto])||e.foto}" alt="${e.legenda}">
+    <figcaption>${e.legenda}
+      <a target="_blank" rel="noopener"
+         href="${wa(`Olá, Idealize & Crie! Vi o modelo exclusivo "${e.legenda}" e quero criar um com as minhas fotos.`)}">Quero um assim</a>
+    </figcaption>
+  </figure>`).join("");
+desenhaChips(); desenhaGrid();
+
+// imagens embutidas: troca o caminho pelo data URI quando disponivel
+const SRC = p => (window.ASSETS && window.ASSETS[p]) || p;
+document.querySelectorAll("img[src]").forEach(im => {
+  const r = SRC(im.getAttribute("src"));
+  if (r !== im.getAttribute("src")) im.src = r;
+});
+function cardHTML(p, msg, cls){
+  return `<article class="card">
+    <img loading="lazy" class="${cls||""}" data-path="${p.foto}" alt="${p.nome}">
+    <div class="in"><h3>${p.nome}</h3><p>${p.desc}</p>
+      <div class="row"><span class="price consulta">Sob orçamento</span>
+      <a class="mini" target="_blank" rel="noopener" href="${wa(msg)}">Pedir</a></div>
+    </div></article>`;
+}
+document.getElementById("grid-modelos").innerHTML = MODELOS.map(p =>
+  cardHTML(p, `Olá, Idealize & Crie! Vi o modelo "${p.nome}" no site e quero um personalizado.`, "gif")).join("");
+document.getElementById("grid-laser").innerHTML = LASER.map(p =>
+  cardHTML(p, `Olá, Idealize & Crie! Quero orçamento de gravação a laser: ${p.nome}.`)).join("");
+document.getElementById("grid-canecas").innerHTML = CANECAS_NOVAS.map(p =>
+  cardHTML(p, `Olá, Idealize & Crie! Quero saber o preço da ${p.nome} personalizada.`)).join("");
+
+// carrega os pacotes de imagem so quando a secao se aproxima da tela
+function carregaAssets(arquivos, secaoId){
+  const sec = document.getElementById(secaoId);
+  const aplica = () => sec.querySelectorAll("img[data-path]").forEach(im => { im.src = SRC(im.dataset.path); });
+  new IntersectionObserver((es, ob) => {
+    if (!es[0].isIntersecting) return;
+    ob.disconnect();
+    (Array.isArray(arquivos) ? arquivos : [arquivos]).forEach(a => {
+      const sc = document.createElement("script");
+      sc.src = a; sc.onload = aplica; document.body.appendChild(sc);
+    });
+  }, {rootMargin: "600px"}).observe(sec);
+}
+carregaAssets(["assets-gifs-1.js","assets-gifs-2.js","assets-gifs-3.js"], "modelos");
+carregaAssets("assets-laser.js", "laser");
+carregaAssets("assets-laser.js", "canecas");
+</script>
+</body>
+</html>
